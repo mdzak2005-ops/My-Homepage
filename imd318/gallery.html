@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | M. ZAKWAN RESUME</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Tambahan CSS sikit supaya video ngam dengan design gambar sedia ada */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            border-radius: 8px; /* Mengikut style kad yang lain */
+            overflow: hidden;
+            background: #000;
+        }
+        .video-wrapper video {
+            width: 100%;
+            display: block;
+            aspect-ratio: 16 / 9; /* Mengekalkan saiz video yang sekata */
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <a href="homepage.html" class="logo">M. ZAKWAN</a>
+            <nav>
+                <ul>
+                    <li><a href="homepage.html">Home</a></li>
+                    <li><a href="biodata.html">Biodata</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="family.html">Family</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="resume-card">
+            <div class="section-title">
+                <h2>Showcase & Media </h2>
+                <div class="line"></div>
+            </div>
+            <p class="gallery-instruction">Click on either image below to visit my official social channels.</p>
+            
+            <div class="photo-grid">
+                <!-- KAD 1: TIKTOK -->
+                <a href="https://www.tiktok.com/@whozacki?_r=1&_t=ZS-977ExsR19Pk" target="_blank" class="img-link-card">
+                    <div class="img-wrapper">
+                        <img src="c:\Users\User\Desktop\gambar 1.jpeg" alt="Zakwan - Cafe Profile" onerror="this.onerror=null; this.src='gambar 1.jpeg';">
+                        <div class="img-overlay">
+                            <span>View TikTok Profile →</span>
+                        </div>
+                    </div>
+                    <div class="card-label">
+                        <h3>@whozacki</h3>
+                        <p>TikTok Channel</p>
+                    </div>
+                </a>
+
+                <!-- KAD 2: INSTAGRAM -->
+                <a href="https://www.instagram.com/zqwanzzz?igsh=aGt6Mno5dmF0djF2" target="_blank" class="img-link-card">
+                    <div class="img-wrapper">
+                        <img src="c:\Users\User\Desktop\gambar 2.jpeg" alt="Zakwan - Mirror Selfie" onerror="this.onerror=null; this.src='gambar 2.jpeg';">
+                        <div class="img-overlay">
+                            <span>View Instagram Profile →</span>
+                        </div>
+                    </div>
+                    <div class="card-label">
+                        <h3>@zqwanzzz</h3>
+                        <p>Instagram Profile</p>
+                    </div>
+                </a>
+
+                <!-- KAD 3: VIDEO BARU (Ditambah di sini) -->
+                <div class="img-link-card">
+                    <div class="video-wrapper">
+                        <video controls preload="metadata">
+                            <source src="c:\Users\User\Downloads\Don Toliver - Secondhand (feat. Rema) [Official Visualizer].mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="card-label">
+                        <h3> DON TOLIVER </h3>
+                        <p>Featured Video Clip</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Zakwan. Handcrafted with HTML & CSS.</p>
+    </footer>
+</body>
+</html>

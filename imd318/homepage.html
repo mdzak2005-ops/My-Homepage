@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | M. ZAKWAN RESUME</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        /* --- Layout Styles for the Game-Style Main Menu --- */
+        .game-menu-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 70vh;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .top-quote {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #d4af37;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+
+        .welcome-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .welcome-subtitle {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 25px; /* Dikecilkan sikit untuk ruang clock widget */
+        }
+
+        /* --- System Clock, Date, and Day Styling --- */
+        .system-clock-widget {
+            background: rgba(30, 37, 43, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 12px;
+            padding: 15px 30px;
+            margin-bottom: 35px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            min-width: 280px;
+        }
+
+        .live-time {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #d4af37;
+            letter-spacing: 2px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .live-date-day {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 5px;
+            font-weight: 600;
+        }
+
+        /* --- Search Bar Styling --- */
+        .search-box-wrapper {
+            width: 100%;
+            max-width: 450px;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .search-box-wrapper input[type="text"] {
+            width: 100%;
+            padding: 14px 20px;
+            background: #1e252b;
+            border: 2px solid rgba(212, 175, 55, 0.2);
+            border-radius: 30px;
+            color: #ffffff;
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.3s ease;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .search-box-wrapper input[type="text"]:focus {
+            border-color: #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+            background: #222930;
+        }
+
+        .search-box-wrapper input[type="text"]::placeholder {
+            color: #64748b;
+            letter-spacing: 1px;
+        }
+
+        #search-error {
+            color: #ff6b6b;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            display: none;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* --- Vertical Game Select Menu Styling --- */
+        .vertical-game-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .game-option-btn {
+            display: block;
+            background: linear-gradient(135deg, #1e252b 0%, #171d22 100%);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 16px 20px;
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            border-radius: 8px;
+            transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .game-option-btn:hover {
+            color: #12161a;
+            background: linear-gradient(90deg, #d4af37, #aa8416);
+            border-color: #d4af37;
+            transform: scale(1.06);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.35);
+        }
+
+        .game-option-btn:hover::before {
+            content: '▶ ';
+            color: #12161a;
+            margin-right: 5px;
+            font-size: 0.9rem;
+        }
+
+        .homepage-header nav {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="homepage-header">
+        <div class="container header-flex" style="justify-content: center; padding: 25px 0;">
+            <a href="homepage.html" class="logo" style="font-size: 1.5rem;">MUHAMMAD ZAKWAN</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="game-menu-container">
+            
+            <!-- Your Custom Top Quote -->
+            <div class="top-quote">"IF YOU CAN'T MAKE IT RIGHT, MAKE IT LEFT"</div>
+            
+            <!-- Welcome Header -->
+            <h1 class="welcome-title">Welcome to my homepage</h1>
+            <p class="welcome-subtitle">Muhammad Zakwan • Portfolio v1.0</p>
+
+            <!-- LIVE SYSTEM CLOCK WIDGET COMPONENT -->
+            <div class="system-clock-widget">
+                <div class="live-time" id="liveTime">00:00:00 AM</div>
+                <div class="live-date-day" id="liveDateDay">LOADING DATE & DAY...</div>
+            </div>
+
+            <!-- Interactive Internal Search Bar Component -->
+            <div class="search-box-wrapper">
+                <form id="portfolioSearchForm" onsubmit="performSearch(event)">
+                    <input type="text" id="searchInput" placeholder="TYPICAL KEYWORDS: BIODATA, EXPERIENCE, EDUCATION..." autocomplete="off">
+                </form>
+                <div id="search-error">❌ No archive found for that keyword!</div>
+            </div>
+
+            <!-- Vertical Navigation Game Modality Grid -->
+            <div class="vertical-game-menu">
+                <a href="biodata.html" class="game-option-btn">BIODATA</a>
+                <a href="experience.html" class="game-option-btn">EXPERIENCE</a>
+                <a href="education.html" class="game-option-btn">EDUCATION</a>
+                <a href="family.html" class="game-option-btn">FAMILY</a>
+                <a href="gallery.html" class="game-option-btn">GALLERY</a>
+                <a href="contact.html" class="game-option-btn">CONTACT</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Zakwan. Handcrafted with HTML & CSS.</p>
+    </footer>
+
+    <script>
+        // --- Live Clock Engine ---
+        function runSystemClock() {
+            const now = new Date();
+
+            // 1. Format Time (12-Hour format with ticking seconds & AM/PM)
+            let hours = now.getHours();
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+
+            hours = hours % 12;
+            hours = hours ? hours : 12; // Convert '0' hours to '12'
+            const formattedHours = String(hours).padStart(2, '0');
+            
+            const timeOutput = `${formattedHours}:${minutes}:${seconds} ${ampm}`;
+
+            // 2. Format Day and Date (e.g., TUESDAY, JUNE 16, 2026)
+            const dateOptions = { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' };
+            const dateOutput = now.toLocaleDateString('en-US', dateOptions);
+
+            // Inject updates to DOM
+            document.getElementById('liveTime').textContent = timeOutput;
+            document.getElementById('liveDateDay').textContent = dateOutput;
+        }
+
+        // Initialize clock immediately, then set interval engine to update every 1 second
+        runSystemClock();
+        setInterval(runSystemClock, 1000);
+
+        // --- Internal Search Logic ---
+        function performSearch(event) {
+            event.preventDefault();
+            
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            const errorMsg = document.getElementById('search-error');
+            
+            errorMsg.style.display = 'none';
+
+            if (query.includes('biodata') || query.includes('about') || query.includes('hobbies') || query.includes('fishing')) {
+                window.location.href = 'biodata.html';
+            } 
+            else if (query.includes('experience') || query.includes('skills') || query.includes('tapau') || query.includes('work')) {
+                window.location.href = 'experience.html';
+            } 
+            else if (query.includes('education') || query.includes('uitm') || query.includes('diploma') || query.includes('study')) {
+                window.location.href = 'education.html';
+            } 
+            else if (query.includes('family') || query.includes('siblings') || query.includes('segamat') || query.includes('parents')) {
+                window.location.href = 'family.html';
+            } 
+            else if (query.includes('gallery') || query.includes('photo') || query.includes('tiktok') || query.includes('instagram')) {
+                window.location.href = 'gallery.html';
+            } 
+            else if (query.includes('contact') || query.includes('phone') || query.includes('email') || query.includes('whatsapp')) {
+                window.location.href = 'contact.html';
+            } 
+            else if (query === 'home' || query === 'homepage') {
+                window.location.href = 'homepage.html';
+            }
+            else if (query === "") {
+                return;
+            }
+            else {
+                errorMsg.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

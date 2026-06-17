@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | M. ZAKWAN RESUME</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific CSS for the Image Map layout on the Contact page */
+        .contact-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .map-wrapper {
+            display: inline-block;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            max-width: 100%;
+            width: 350px; 
+            background: #1e252b;
+        }
+
+        .map-wrapper:hover {
+            transform: scale(1.02);
+            border-color: #d4af37;
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .map-wrapper img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .map-label {
+            padding: 15px;
+            background: #1e252b;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .map-label h3 {
+            color: #ffffff;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        .map-label p {
+            color: #d4af37;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+        }
+
+        /* Container to align contact info buttons */
+        .contact-info-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            margin-top: 5px;
+        }
+
+        /* Style for Phone and Email buttons */
+        .contact-btn {
+            display: inline-block;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: bold;
+            background: rgba(212, 175, 55, 0.15);
+            padding: 8px 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            transition: all 0.3s ease;
+            width: 85%; /* Keeps button sizes uniform and neat */
+            box-sizing: border-box;
+        }
+
+        .contact-btn:hover {
+            background: #d4af37;
+            color: #1e252b;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <a href="homepage.html" class="logo">M. ZAKWAN</a>
+            <nav>
+                <ul>
+                    <li><a href="homepage.html">Home</a></li>
+                    <li><a href="biodata.html">Biodata</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="family.html">Family</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="resume-card">
+            <div class="section-title">
+                <h2>Contact & Socials</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="contact-container">
+                <p class="gallery-instruction">Say Hi to Tam, interact with him below to visit my social channels!</p>
+                
+                <!-- IMAGE MAP CARD -->
+                <div class="map-wrapper">
+                    <img src="c:\Users\User\Pictures\kucing.jpg" alt="Zakwan - Interactive Cat Map" usemap="#catmap">
+                    
+                    <div class="map-label">
+                        <h3>Connect With Me</h3>
+                        <p>🐱 Click CAT FACE for Insta | 🐾 Click CAT BODY for TikTok</p>
+                        
+                        <!-- Contact Info Buttons Section -->
+                        <div class="contact-info-buttons">
+                            <a href="tel:01133124980" class="contact-btn">📞 Phone: 011 3312 4980</a>
+                            <a href="mailto:mdzak2005@gmail.com" class="contact-btn">✉️ Email: mdzak2005@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE MAP DEFINITIONS -->
+                <map name="catmap">
+                    <area shape="circle" coords="175,190,60" alt="Instagram Profile" href="https://www.instagram.com/zqwanzzz?igsh=aGt6Mno5dmF0djF2" target="_blank">
+                    <area shape="rect" coords="90,260,260,420" alt="TikTok Channel" href="https://www.tiktok.com/@whozacki?_r=1&_t=ZS-977ExsR19Pk" target="_blank">
+                </map>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Zakwan. Handcrafted with HTML & CSS.</p>
+    </footer>
+</body>
+</html>
